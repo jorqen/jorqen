@@ -38,7 +38,7 @@ I design and run my own **multi-agent development harness**: scoped skills, role
 
 - **Website & PDF resume:** [jorqen.link](https://jorqen.link) · [EN PDF](https://jorqen.link/en/Matvey_Sizov.pdf) · [RU PDF](https://jorqen.link/ru/Matvey_Sizov.pdf)
 - **Telegram:** [@jorqen](https://t.me/jorqen) · **Email:** [matvey@jorqen.link](mailto:matvey@jorqen.link)
-- **LinkedIn:** [linkedin.com/in/jorqen](https://linkedin.com/in/jorqen)
+- **LinkedIn:** [linkedin.com/in/matveysizov](https://linkedin.com/in/matveysizov)
 
 <details>
 <summary><b>По-русски</b></summary>

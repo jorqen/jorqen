@@ -324,7 +324,7 @@ def test_hero_compact_full_width_layout_and_contact_labels() -> None:
 
     expected_contacts = {
         "email": ("matvey@jorqen.link", "mailto:matvey@jorqen.link"),
-        "linkedin": ("LinkedIn", "https://linkedin.com/in/jorqen"),
+        "linkedin": ("LinkedIn", "https://linkedin.com/in/matveysizov"),
         "github": ("GitHub", "https://github.com/jorqen"),
         "telegram": ("Telegram", "https://t.me/jorqen"),
     }

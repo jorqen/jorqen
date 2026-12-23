@@ -115,7 +115,7 @@ def test_printed_text_clean_domains_and_full_click_targets() -> None:
     literal_expected = {
         "jorqen.link",
         "matvey@jorqen.link",
-        "linkedin.com/in/jorqen",
+        "linkedin.com/in/matveysizov",
         "github.com/jorqen",
         "t.me/jorqen",
         "atom.auto",
