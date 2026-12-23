@@ -690,20 +690,31 @@ def test_sber_and_sbertech_logos_are_transparent_and_distinct() -> None:
             )
             eq(f"{name}: нет непрозрачной белой подложки/окантовки", opaque_white, 0)
             if name == "sbertech-logo.png":
-                # Фирменный цвет СберТеха — синий #007DEE, а не зелёный Сбера.
-                opaque_rgb = [
-                    (pixels[i], pixels[i + 1], pixels[i + 2])
-                    for i in range(0, len(pixels), 4)
-                    if pixels[i + 3] > 200
-                ]
-                blue_pixels = sum(1 for r, g, b in opaque_rgb if b > 200 and b > g + 60 and r < 60)
-                check("sbertech-logo.png: знак в фирменном синем цвете СберТеха", blue_pixels / len(opaque_rgb) > 0.9)
+                # Логотип СберТеха монохромный: чёрный на светлом фоне, без цветного оттенка.
+                dark_opaque = sum(
+                    1 for i in range(0, len(pixels), 4)
+                    if pixels[i + 3] > 200 and max(pixels[i], pixels[i + 1], pixels[i + 2]) < 40
+                )
+                total_opaque = sum(1 for i in range(3, len(pixels), 4) if pixels[i] > 200)
+                check("sbertech-logo.png: знак чёрный монохромный", dark_opaque / total_opaque > 0.99)
             left, top, right, bottom = rgba.getchannel("A").getbbox()
             check(
                 f"{name}: знак не упирается в край холста и центрирован с полями >=4px",
                 min(left, top, 128 - right, 128 - bottom) >= 4 and abs(left - (128 - right)) <= 1,
                 str((left, top, right, bottom)),
             )
+    dark_st = gen.MEDIA_ROOT / "dark" / "sbertech-logo.png"
+    with Image.open(dark_st) as im:
+        eq("dark/sbertech-logo.png: размер 128×128", im.size, (128, 128))
+        eq("dark/sbertech-logo.png: режим RGBA", im.mode, "RGBA")
+        rgba = im.convert("RGBA")
+        pixels = rgba.tobytes()
+        white_opaque = sum(
+            1 for i in range(0, len(pixels), 4)
+            if pixels[i + 3] > 200 and min(pixels[i], pixels[i + 1], pixels[i + 2]) > 240
+        )
+        total_opaque = sum(1 for i in range(3, len(pixels), 4) if pixels[i] > 200)
+        check("dark/sbertech-logo.png: знак белый монохромный на прозрачном фоне", total_opaque > 0 and white_opaque / total_opaque > 0.99)
 
 
 def test_link_label_with_icon_escapes_text_and_keeps_icon_inside_tail() -> None:

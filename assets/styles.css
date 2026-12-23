@@ -727,7 +727,7 @@ html:not(.js) .tab-panel + .tab-panel {
 }
 
 /* Логотипы без белой окантовки: прозрачный фон сразу на поверхности карточки.
-   Для Exnode подключена официальная пара light/dark (см. render_company_icon). */
+   Для Exnode и Sber Tech подключены пары light/dark (см. render_company_icon). */
 .company-logo {
   display: inline-flex;
   width: 34px;
