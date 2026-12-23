@@ -1616,13 +1616,17 @@ html:not(.js) .expand-body {
   .timeline-item,
   .skill-card,
   .strength-card,
-  .education-item {
-    box-shadow: none;
-    break-inside: avoid;
-  }
-
+  .education-item,
   .project-card {
     box-shadow: none;
+  }
+
+  .hero,
+  .timeline-item,
+  .skill-card,
+  .strength-card,
+  .education-item,
+  .project-card {
     break-inside: avoid;
   }
 

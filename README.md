@@ -2,7 +2,7 @@
 
 **Backend Tech Lead · Go & Rust · Distributed Systems · AI Engineering**
 
-Backend engineer and tech lead with 5+ years of commercial experience building high-load, fault-tolerant systems and the teams behind them. I own architecture end to end — from latency budgets and consensus/fencing mechanics to production observability, delivery and hiring.
+Backend engineer and tech lead with 5+ years of commercial experience building high-load, fault-tolerant systems and the teams behind them. I own architecture end to end — from latency budgets and fencing/quorum-write mechanics to production observability, delivery and hiring.
 
 ## What I build
 

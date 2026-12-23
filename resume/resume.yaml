@@ -22,7 +22,7 @@ person:
     en: >-
       Backend Tech Lead (Go/Rust) with 5+ years of commercial backend development. At ATOM (electric vehicles) I lead the telemetry and broker teams (4 engineers) and own and develop the fleet HA MQTT broker (~5K msg/s in production, 70K+ in load tests, target 99.9% SLO). Built payment and crypto-exchange backends, work on KYT/AML crypto-transaction screening in Rust and code daily with my own multi-agent AI harness.
     ru: >-
-      Backend Tech Lead (Go/Rust): 5+ лет коммерческой разработки. В АТОМе (электромобили) руковожу командами телеметрии и брокера (4 инженера), владею и развиваю HA MQTT-брокер автопарка (~5K сообщений/с в проде, 70K+ в тесте, целевой SLO 99,9%). Делал платежи и криптобиржу, работаю над KYT/AML-скринингом на Rust и пишу код со своим мультиагентным AI-harness.
+      Backend Tech Lead (Go/Rust): 5+ лет коммерческой backend-разработки. В АТОМе (электромобили) руковожу командами телеметрии и брокера (4 инженера), владею и развиваю HA MQTT-брокер автопарка (~5K сообщений/с в проде, 70K+ в тесте, целевой SLO 99,9%). Делал платежи и криптобиржу, работаю над KYT/AML-скринингом на Rust и ежедневно пишу код со своим мультиагентным AI-harness.
   downloadSummary:
     en: >-
       Backend Tech Lead (Go/Rust), 5+ years in backend and over 1 year leading teams. Designed and built HA for an EV fleet MQTT broker (target SLO 99.9%) and a Rust KYT/AML crypto-transaction screening service. Creator of a multi-agent harness with verification gates and independent LLM code review.
@@ -195,8 +195,8 @@ experience:
       highlights:
         - en: "Built the KYT/AML aggregator in Rust (tokio, actix-web, sqlx) for SHARD, AMLCrypto and BitOK: per-provider Gradient2 concurrency windows (RTT gradient, halving on 429/5xx), Retry-After cooldown gates and AIMD DB checkout admission; ~500 peak TPS in load tests and ≥20 TPS sustained under provider degradation."
           ru: "Разработал KYT/AML-агрегатор на Rust (tokio, actix-web, sqlx) для SHARD, AMLCrypto и BitOK: адаптивные окна параллелизма Gradient2 у каждого провайдера (RTT-градиент, halving на 429/5xx), паузы по Retry-After и AIMD-допуск к соединениям БД; ~500 TPS пика в нагрузочных тестах и поддержание ≥20 TPS при деградации провайдеров."
-        - en: "Moved screening to async completion: 201 Created + Location for pending checks (200 OK when completed), per-check tokio tasks with provider backoff, FOR UPDATE SKIP LOCKED recovery of expired leases and SIGTERM drain of paid provider calls."
-          ru: "Перевёл скрининг на асинхронное завершение: 201 Created + Location для незавершённых проверок (200 OK при завершении), фоновые задачи tokio с backoff провайдера, восстановление истёкших lease через FOR UPDATE SKIP LOCKED и дренаж оплаченных вызовов по SIGTERM."
+        - en: "Moved screening to asynchronous processing: 201 Created + Location for pending checks (200 OK when completed), per-check tokio tasks with provider backoff, FOR UPDATE SKIP LOCKED recovery of expired leases and SIGTERM drain of paid provider calls."
+          ru: "Перевёл скрининг на асинхронную обработку: 201 Created + Location для незавершённых проверок (200 OK при завершении), фоновые задачи tokio с backoff провайдера, восстановление истёкших lease через FOR UPDATE SKIP LOCKED и дренаж оплаченных вызовов по SIGTERM."
         - en: "Stabilized API contract E2E suites for parallel CI on testcontainers and published KYT quota and OpenAPI profiles via Sber's API gateway (SOWA)."
           ru: "Стабилизировал контрактные E2E-тесты API для параллельного CI на testcontainers и публиковал квоты и OpenAPI-профили KYT через API-шлюз Сбера (SOWA)."
         - en: "Built live provider runs and k6 load tests with TPS measurements, plus a repeatable Amity-Ethereum bridge test for the SCUF token (Solidity, Foundry)."
@@ -238,9 +238,9 @@ experience:
         - en: "Implemented the business-users domain in the wallet core: owner-employee hierarchy, roles and card access rules, employee lifecycle with status events."
           ru: "Реализовал домен бизнес-пользователей в ядре кошелька: иерархия владелец–сотрудник, роли и права доступа к картам, жизненный цикл сотрудника с событиями."
         - en: "Ensured eventual consistency of cards and transactions via transactional outbox and NATS JetStream domain events."
-          ru: "Обеспечил итоговую согласованность карт и транзакций через transactional outbox и доменные события в NATS JetStream."
-        - en: "Built card issuance, transaction access rules and secure card iframes, plus wallet and crypto top-ups (Fireblocks custody, REAP card processing)."
-          ru: "Реализовал выпуск карт, правила доступа к транзакциям и защищённые iframe-экраны карт, а также пополнение карт с кошельков и криптой (кастоди Fireblocks, процессинг REAP)."
+          ru: "Обеспечил eventual consistency карт и транзакций через transactional outbox и доменные события в NATS JetStream."
+        - en: "Built card issuance, transaction access rules and secure card iframes, plus card funding from wallets and crypto (Fireblocks custody, REAP card processing)."
+          ru: "Реализовал выпуск карт, правила доступа к транзакциям и защищённые iframe-экраны карт, а также пополнение карт с кошельков и криптовалюты (хранение активов Fireblocks, процессинг REAP)."
         - en: "Set up GitOps delivery (Flux, Kustomize) with Terraform infrastructure and Grafana/Loki/Tempo observability."
           ru: "Настроил GitOps-поставку (Flux, Kustomize), подготовку инфраструктуры через Terraform и наблюдаемость Grafana/Loki/Tempo."
 
@@ -445,8 +445,8 @@ experience:
           ru: "Оптимизировал платёжные и отчётные запросы PostgreSQL по планам EXPLAIN ANALYZE, переписав вложенные подзапросы под индексы: время сократилось с 10-30 с до <1 с."
         - en: "Split a monolithic backend into focused services and moved internal communication from REST to gRPC, reducing latency and clarifying service boundaries."
           ru: "Разделил монолитный backend на сфокусированные сервисы и перевёл внутреннее взаимодействие с REST на gRPC, снизив задержку и прояснив границы сервисов."
-        - en: "Resolved a critical currency-conversion incident: rolled back affected DB transactions and hardened validation and release discipline."
-          ru: "Устранил критический инцидент с конвертацией валют: откатил затронутые транзакции БД и усилил валидацию и дисциплину релизов."
+        - en: "Resolved a critical currency-conversion incident (DB rollback, hardened validation); built link-based payments (cards and crypto)."
+          ru: "Устранил критический инцидент с конвертацией валют (откат транзакций БД, усиленная валидация); реализовал оплату по ссылке (карты и криптовалюты)."
       stack:
         - "Go"
         - "PostgreSQL"
@@ -734,6 +734,7 @@ skills:
       downloadItems:
         - "Docker"
         - "Kubernetes"
+        - "controller-runtime"
         - "Helm"
         - "Istio"
         - "ArgoCD"
@@ -743,6 +744,7 @@ skills:
         - "Yandex Cloud"
         - "Jenkins"
         - "GitLab CI"
+        - "CI/CD"
         - "Linux"
     - title:
         en: "Security and Identity"
@@ -759,6 +761,7 @@ skills:
         - "Secrets management"
       downloadItems:
         - "mTLS"
+        - "TLS"
         - "Open Policy Agent"
         - "HashiCorp Vault"
         - "Keycloak"
@@ -799,6 +802,7 @@ skills:
         - "Kimi Code"
         - "MCP"
         - {en: "Multi-agent orchestration", ru: "мультиагентная оркестрация"}
+        - "Function calling"
         - "JSON Schema"
         - "LLM-as-a-judge"
         - "ONNX Runtime"
@@ -840,7 +844,7 @@ skills:
       items:
         - "Distributed systems"
         - "High availability"
-        - {en: "Go concurrency", ru: "конкурентность в Go"}
+        - "Go concurrency"
         - "High-load systems"
         - "Leader election"
         - "Kubernetes operators"
@@ -875,6 +879,11 @@ skills:
         en: "Spoken Languages"
         ru: "Разговорные языки"
       items:
+        - en: "Russian (Native)"
+          ru: "Русский (родной)"
+        - en: "English (B2)"
+          ru: "Английский (B2)"
+      downloadItems:
         - en: "Russian (Native)"
           ru: "русский (родной)"
         - en: "English (B2)"
