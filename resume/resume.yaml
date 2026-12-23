@@ -1,0 +1,925 @@
+# yaml-language-server: $schema=./resume.schema.yaml
+schema: "jorqen.resume.v1"
+defaultLanguage: "en"
+languages:
+  - "en"
+  - "ru"
+
+site:
+  url: "https://jorqen.link"
+
+person:
+  name:
+    en: "Matvey Sizov"
+    ru: "Матвей Сизов"
+  headline:
+    en: "Backend Tech Lead (Go/Rust) — Distributed Systems and AI Engineering"
+    ru: "Backend Tech Lead (Go/Rust) — распределённые системы и AI-разработка"
+  role:
+    en: "Go and Rust backend | High-load and HA | AI-first engineering"
+    ru: "Backend на Go и Rust | Высокие нагрузки и HA | AI-first разработка"
+  summary:
+    en: >-
+      Backend Tech Lead (Go/Rust) with 5+ years of commercial backend development. At ATOM (electric vehicles) I lead the telemetry and broker teams (4 engineers) and own and develop the fleet HA MQTT broker (~5K msg/s in production, 70K+ in load tests, target 99.9% SLO). Built payment and crypto-exchange backends, work on KYT/AML crypto-transaction screening in Rust and code daily with my own multi-agent AI harness.
+    ru: >-
+      Backend Tech Lead (Go/Rust): 5+ лет коммерческой разработки. В АТОМе (электромобили) руковожу командами телеметрии и брокера (4 инженера), владею и развиваю HA MQTT-брокер автопарка (~5K сообщений/с в проде, 70K+ в тесте, целевой SLO 99,9%). Делал платежи и криптобиржу, работаю над KYT/AML-скринингом на Rust и пишу код со своим мультиагентным AI-harness.
+  downloadSummary:
+    en: >-
+      Backend Tech Lead (Go/Rust), 5+ years in backend and over 1 year leading teams. Designed and built HA for an EV fleet MQTT broker (target SLO 99.9%) and a Rust KYT/AML crypto-transaction screening service. Creator of a multi-agent harness with verification gates and independent LLM code review.
+    ru: >-
+      Backend Tech Lead (Go/Rust): 5+ лет backend и более 1 года руководства командами. Построил HA-контур MQTT-брокера автопарка (целевой SLO 99,9%) и сервис KYT/AML-скрининга криптотранзакций на Rust. Автор мультиагентного harness с гейтами проверки и независимым LLM-ревью кода.
+  metrics:
+    - value:
+        en: "5+ years"
+        ru: "5+ лет"
+      label:
+        en: "commercial backend"
+        ru: "коммерческого backend-опыта"
+    - value: "Tech Lead"
+      label:
+        en: "2 teams, 4 engineers"
+        ru: "2 команды, 4 инженера"
+    - value: "Go + Rust"
+      label:
+        en: "AI-first, high-load"
+        ru: "AI-first, высокие нагрузки"
+  photo:
+    src: "matvey-formal.png"
+    position: "center 22%"
+    filter: "brightness(0.99) contrast(1.02) saturate(0.96)"
+    caption:
+      en: "Formal portrait"
+      ru: "Деловой портрет"
+  facts:
+    - icon: "location.svg"
+      key: "location"
+      label:
+        en: "Location"
+        ru: "Локация"
+      value:
+        en: "Moscow, Russia"
+        ru: "Москва, Россия"
+    - icon: "education.svg"
+      label:
+        en: "Languages"
+        ru: "Языки"
+      value:
+        en: "Russian, English (B2)"
+        ru: "Русский, английский (B2)"
+    - icon: "briefcase.svg"
+      key: "format"
+      label:
+        en: "Format"
+        ru: "Формат работы"
+      value:
+        en: "Remote, hybrid or office; open to relocation"
+        ru: "Удалённо, гибрид, офис; открыт к релокации"
+contacts:
+  website:
+    icon: "website.svg"
+  email:
+    icon: "contact.svg"
+    value: "matvey@jorqen.link"
+  linkedin:
+    icon: "linkedin.svg"
+    value: "https://linkedin.com/in/jorqen"
+  github:
+    icon: "github.svg"
+    value: "https://github.com/jorqen"
+  telegram:
+    icon: "telegram.svg"
+    value: "https://t.me/jorqen"
+
+resumeLabels:
+  present:
+    en: "Present"
+    ru: "настоящее время"
+  expectedGraduation:
+    en: "Expected graduation"
+    ru: "Ожидаемое окончание"
+
+siteUi:
+  navResume:
+    en: "Resume"
+    ru: "Резюме"
+  navProjects:
+    en: "Projects"
+    ru: "Проекты"
+  navExperience:
+    en: "Experience"
+    ru: "Опыт"
+  navEducation:
+    en: "Education"
+    ru: "Образование"
+  navSkills:
+    en: "Skills"
+    ru: "Стек"
+  navAbout:
+    en: "About"
+    ru: "О себе"
+  langSwitcherLabel:
+    en: "Language switcher"
+    ru: "Переключение языка"
+  navLabel:
+    en: "Section navigation"
+    ru: "Навигация по разделам"
+  skipToContent:
+    en: "Skip to content"
+    ru: "Перейти к содержимому"
+  theme:
+    toDark:
+      en: "Dark theme"
+      ru: "Тёмная тема"
+    toLight:
+      en: "Light theme"
+      ru: "Светлая тема"
+    switcherLabel:
+      en: "Theme switcher"
+      ru: "Переключение темы"
+  resumeDownloads:
+    title:
+      en: "Download resume"
+      ru: "Скачать резюме"
+    labels:
+      pdf:
+        en: "Download PDF"
+        ru: "Скачать PDF"
+      docx:
+        en: "DOCX"
+        ru: "DOCX"
+      txt:
+        en: "TXT"
+        ru: "TXT"
+  footer:
+    en: "© {year} {name}. Personal website for recruiters and hiring managers."
+    ru: "© {year} {name}. Сайт-визитка для рекрутеров и менеджеров по найму."
+
+experience:
+  title:
+    en: "Professional Experience"
+    ru: "Профессиональный опыт"
+  downloadTitle:
+    en: "Experience"
+    ru: "Опыт работы"
+  mainTabLabel:
+    en: "Core experience"
+    ru: "Основной опыт"
+  extraTabLabel:
+    en: "Additional experience"
+    ru: "Дополнительный опыт"
+  extraTabLead:
+    en: "Complementary experience in adjacent domains: Rust KYT/AML crypto-transaction screening and Go fintech wallets."
+    ru: "Дополняет основной опыт в смежных доменах: KYT/AML-скрининг криптотранзакций на Rust и финтех-кошельки на Go."
+  detailsLabel:
+    en: "More details"
+    ru: "Подробнее"
+  items:
+    - company: "Sber"
+      icon: "sber-logo.png"
+      skipDownloads: true
+      role: "Backend Engineer (DeFi, Rust)"
+      startDate: "2026-06"
+      location:
+        en: "Moscow, Russia"
+        ru: "Москва, Россия"
+      summary:
+        en: >-
+          Backend engineer in Sber's digital assets team: I work on DeFi infrastructure and the Rust KYT/AML transaction-screening service.
+        ru: >-
+          Backend-разработчик в команде цифровых активов Сбера: работаю над DeFi-инфраструктурой и сервисом KYT/AML-скрининга транзакций на Rust.
+      downloadSummary:
+        en: >-
+          Backend engineer in Sber's digital assets team working on the Rust KYT/AML screening service.
+        ru: >-
+          Backend-разработчик в команде цифровых активов Сбера; работаю над KYT/AML-скринингом на Rust.
+      highlights:
+        - en: "Built the KYT/AML aggregator in Rust (tokio, actix-web, sqlx) for SHARD, AMLCrypto and BitOK: per-provider Gradient2 concurrency windows (RTT gradient, halving on 429/5xx), Retry-After cooldown gates and AIMD DB checkout admission; ~500 peak TPS in load tests and ≥20 TPS sustained under provider degradation."
+          ru: "Разработал KYT/AML-агрегатор на Rust (tokio, actix-web, sqlx) для SHARD, AMLCrypto и BitOK: адаптивные окна параллелизма Gradient2 у каждого провайдера (RTT-градиент, halving на 429/5xx), паузы по Retry-After и AIMD-допуск к соединениям БД; ~500 TPS пика в нагрузочных тестах и поддержание ≥20 TPS при деградации провайдеров."
+        - en: "Moved screening to async completion: 201 Created + Location for pending checks (200 OK when completed), per-check tokio tasks with provider backoff, FOR UPDATE SKIP LOCKED recovery of expired leases and SIGTERM drain of paid provider calls."
+          ru: "Перевёл скрининг на асинхронное завершение: 201 Created + Location для незавершённых проверок (200 OK при завершении), фоновые задачи tokio с backoff провайдера, восстановление истёкших lease через FOR UPDATE SKIP LOCKED и дренаж оплаченных вызовов по SIGTERM."
+        - en: "Stabilized API contract E2E suites for parallel CI on testcontainers and published KYT quota and OpenAPI profiles via Sber's API gateway (SOWA)."
+          ru: "Стабилизировал контрактные E2E-тесты API для параллельного CI на testcontainers и публиковал квоты и OpenAPI-профили KYT через API-шлюз Сбера (SOWA)."
+        - en: "Built live provider runs and k6 load tests with TPS measurements, plus a repeatable Amity-Ethereum bridge test for the SCUF token (Solidity, Foundry)."
+          ru: "Добавил прогоны на живых провайдерах и нагрузочные тесты k6 с замерами TPS, а также повторяемый тест моста Amity-Ethereum для токена SCUF (Solidity, Foundry)."
+
+      stack:
+        - "Rust"
+        - "tokio"
+        - "actix-web"
+        - "sqlx"
+        - "PostgreSQL"
+        - "OpenTelemetry"
+        - "Prometheus"
+        - "Liquibase"
+        - "Docker"
+        - "Testcontainers"
+      url: "https://sberbank.ru"
+
+    - company: "Velmie"
+      icon: "velmie-logo.png"
+      skipDownloads: true
+      role: "Go Backend Engineer"
+      startDate: "2026-06"
+      endDate: "2026-12"
+      location:
+        en: "Remote"
+        ru: "Удалённо"
+      summary:
+        en: >-
+          Go backend engineer in an international, English-speaking team on a white-label fintech platform: multi-currency wallets, bank cards, crypto funding and business accounts exposed to client products through APIs.
+        ru: >-
+          Go backend-разработчик в международной англоязычной команде white-label финтех-платформы: мультивалютные кошельки, банковские карты, криптопополнения и бизнес-счета, доступные клиентским продуктам через API.
+      downloadSummary:
+        en: >-
+          Go backend engineer in an English-speaking team on a white-label fintech platform: wallets, cards, crypto funding, business accounts.
+        ru: >-
+          Go backend-разработчик в англоязычной команде white-label финтех-платформы: кошельки, карты, криптопополнения, бизнес-счета.
+      highlights:
+        - en: "Implemented the business-users domain in the wallet core: owner-employee hierarchy, roles and card access rules, employee lifecycle with status events."
+          ru: "Реализовал домен бизнес-пользователей в ядре кошелька: иерархия владелец–сотрудник, роли и права доступа к картам, жизненный цикл сотрудника с событиями."
+        - en: "Ensured eventual consistency of cards and transactions via transactional outbox and NATS JetStream domain events."
+          ru: "Обеспечил итоговую согласованность карт и транзакций через transactional outbox и доменные события в NATS JetStream."
+        - en: "Built card issuance, transaction access rules and secure card iframes, plus wallet and crypto top-ups (Fireblocks custody, REAP card processing)."
+          ru: "Реализовал выпуск карт, правила доступа к транзакциям и защищённые iframe-экраны карт, а также пополнение карт с кошельков и криптой (кастоди Fireblocks, процессинг REAP)."
+        - en: "Set up GitOps delivery (Flux, Kustomize) with Terraform infrastructure and Grafana/Loki/Tempo observability."
+          ru: "Настроил GitOps-поставку (Flux, Kustomize), подготовку инфраструктуры через Terraform и наблюдаемость Grafana/Loki/Tempo."
+
+      stack:
+        - "Go"
+        - "Gin"
+        - "MySQL"
+        - "NATS JetStream"
+        - "Kubernetes"
+        - "Helm"
+        - "Terraform"
+        - "Grafana"
+        - "OpenTelemetry"
+        - "Ory Oathkeeper"
+      url: "https://velmie.com"
+    - icon: "atom-logo.png"
+      company:
+        en: "ATOM"
+        ru: "АТОМ"
+      role: "Backend Tech Lead"
+      startDate: "2025-02"
+      location:
+        en: "Remote"
+        ru: "Удалённо"
+      summary:
+        en: >-
+          ATOM develops an electric-vehicle platform. I lead vehicle telemetry and own the HA MQTT broker carrying fleet traffic.
+        ru: >-
+          АТОМ развивает платформу электромобилей. Веду телеметрию и владею высокодоступным MQTT-брокером трафика автопарка.
+      downloadSummary:
+        en: >-
+          ATOM builds an electric-vehicle platform. I lead vehicle telemetry and the HA MQTT broker for fleet traffic.
+        ru: >-
+          АТОМ развивает платформу электромобилей. Веду телеметрию автомобиля и владею высокодоступным MQTT-брокером трафика автопарка.
+      highlights:
+        - en: "Own and develop the fleet HA MQTT broker on a Mochi MQTT fork in Go: ~5K msg/s in production from ~500 vehicles; load-tested to 70K+ msg/s (1000 clients, ~1 KB) with p99 routing <50 ms excluding network latency."
+          ru: "Владею и развиваю HA MQTT-брокер автопарка на базе форка Mochi MQTT на Go: ~5K сообщений/с в проде от ~500 машин; в тесте 70K+ сообщений/с (1000 клиентов, ~1 КБ) при p99 маршрутизации <50 мс без учёта сетевой задержки."
+        - en: "Tech lead of the telemetry and broker squads: 4 engineers total, 2 direct reports; own architecture, two-week sprints, task decomposition, code review and release delivery."
+          ru: "Техлид команд телеметрии и брокера: 4 инженера суммарно, 2 прямых подчинённых; архитектура, двухнедельные спринты, декомпозиция задач, код-ревью и поставка релизов."
+        - en: "Designed HA on Kubernetes Lease fencing and Redis WAL (Sentinel): PUBACK for QoS 1 only after WAIT replication and fenced Lua projection, with fencing guards on append and projection."
+          ru: "Спроектировал HA на Kubernetes Lease (fencing) и Redis WAL (Sentinel): PUBACK для QoS 1 только после репликации WAIT и fenced Lua-проекции, с проверкой fencing при записи и проекции."
+        - en: "Built at-least-once MQTT delivery with idempotent WAL projection (deduplication by operation ID) and shard transfers in a 1024-bucket CRC32 placement ring."
+          ru: "Обеспечил at-least-once доставку MQTT с идемпотентной проекцией WAL (дедупликация по ID операции) и переносом шардов в кольце из 1024 корзин CRC32."
+        - en: "Added multi-tenancy, mTLS and in-process OPA topic authorization to a Mochi MQTT fork, distributing AMS roles and revocations via a Kafka journal and Redis."
+          ru: "Добавил в форк Mochi MQTT мультитенантность, mTLS и in-process авторизацию топиков в OPA с распределением ролей и отзывов AMS через Kafka-журнал и Redis."
+        - en: "Chose one low-latency service over a planned multi-service split: benchmarks showed cross-service hops pushing p99 past the 50 ms budget."
+          ru: "Выбрал единый низколатентный сервис вместо микросервисного дробления: на замерах межсервисные переходы выносили p99 за бюджет 50 мс."
+        - en: "Built observability from scratch: Prometheus metrics, Grafana dashboards, Loki logs and degradation alerts for a target 99.9% SLO."
+          ru: "Построил с нуля наблюдаемость: метрики Prometheus, дашборды Grafana, логи Loki и алерты на деградацию под целевой SLO 99,9%."
+        - en: "Fixed broker memory leaks using pprof heap profiles: unbounded maps and leaked expired-session subscriptions and inflight data."
+          ru: "Устранил утечки памяти брокера по heap-профилям pprof: неограниченный рост map и утечку подписок и inflight данных истёкших сессий."
+        - en: "Own CI/CD and delivery: ArgoCD GitOps, Helm, Ansible, Yandex Cloud managed databases and Vault."
+          ru: "Владею CI/CD и поставкой: ArgoCD GitOps, Helm, Ansible, управляемые базы Yandex Cloud и Vault."
+        - en: "Aligned broker architecture with adjacent teams: architecture and requirements docs in Confluence, cross-team presentations and integration contracts."
+          ru: "Согласовал архитектуру брокера со смежными командами: документация и требования в Confluence, презентации и интеграционные контракты."
+      downloadHighlights:
+        - en: "Own and develop the fleet HA MQTT broker on a Mochi MQTT fork in Go: ~5K msg/s in production from ~500 vehicles; load-tested to 70K+ msg/s (1000 clients, ~1 KB) with p99 routing <50 ms excluding network latency."
+          ru: "Владею и развиваю HA MQTT-брокер автопарка на базе форка Mochi MQTT на Go: ~5K сообщений/с в проде от ~500 машин; в тесте 70K+ сообщений/с (1000 клиентов, ~1 КБ) при p99 маршрутизации <50 мс без учёта сетевой задержки."
+        - en: "Tech lead of the telemetry and broker squads: 4 engineers total, 2 direct reports; architecture, two-week sprints, task decomposition, code review and releases."
+          ru: "Техлид команд телеметрии и брокера: 4 инженера суммарно, 2 прямых подчинённых; архитектура, двухнедельные спринты, декомпозиция задач, код-ревью и релизы."
+        - en: "Designed HA on Kubernetes Lease fencing and Redis WAL: PUBACK for QoS 1 only after WAIT replication and fenced Lua projection, with fencing guards on append and projection."
+          ru: "Спроектировал HA на Kubernetes Lease (fencing) и Redis WAL: PUBACK для QoS 1 только после репликации WAIT и fenced Lua-проекции, с проверкой fencing при записи и проекции."
+        - en: "Added mTLS, in-process OPA authorization and multi-tenancy to a Mochi MQTT fork with role and revocation sync via Kafka and Redis; built at-least-once MQTT delivery with idempotent WAL projection and shard transfers in a 1024-bucket CRC32 ring."
+          ru: "Добавил в форк Mochi MQTT mTLS, in-process OPA-авторизацию и мультитенантность с синхронизацией ролей и отзывов через Kafka и Redis; обеспечил at-least-once доставку MQTT с идемпотентной проекцией WAL и переносом шардов в кольце из 1024 корзин CRC32."
+        - en: "Chose one low-latency service over a planned multi-service split after benchmarks showed cross-service hops exceeding the 50 ms budget."
+          ru: "Выбрал единый низколатентный сервис вместо микросервисного дробления: межсервисные переходы на замерах превышали бюджет 50 мс."
+        - en: "Built observability (Prometheus, Grafana, Loki, alerts for a target 99.9% SLO) and fixed memory leaks in maps and expired-session state via pprof heap profiles."
+          ru: "Построил наблюдаемость (Prometheus, Grafana, Loki, алерты на деградацию под целевой SLO 99,9%) и устранил по heap-профилям pprof утечки памяти в map и данных истёкших сессий."
+        - en: "Own CI/CD and delivery: ArgoCD GitOps, Helm, Ansible, managed Yandex Cloud databases and Vault."
+          ru: "Владею CI/CD и поставкой: ArgoCD GitOps, Helm, Ansible, управляемые базы Yandex Cloud и Vault."
+      stack:
+        - "Go"
+        - "MQTT"
+        - "Redis"
+        - "PostgreSQL"
+        - "Apache Kafka"
+        - "OPA"
+        - "Kubernetes"
+        - "Prometheus"
+        - "Grafana"
+        - "ArgoCD"
+      url: "https://atom.auto"
+
+    - icon: "sbertech-logo.png"
+      company: "Sber Tech"
+      role: "Middle Software Engineer"
+      startDate: "2024-01"
+      endDate: "2025-02"
+      location:
+        en: "Moscow, Russia"
+        ru: "Москва, Россия"
+      summary:
+        en: >-
+          Platform V, Service Mesh & Platform Infrastructure team: customized Istio fork and Kubernetes components.
+        ru: >-
+          Platform V, команда Service Mesh & Platform Infrastructure: кастомизированный форк Istio и Kubernetes.
+      downloadSummary:
+        en: >-
+          Sber Tech (Platform V): customized Istio fork and Kubernetes infrastructure components.
+        ru: >-
+          Sber Tech (Platform V): кастомизированный форк Istio и Kubernetes-инфраструктура.
+      highlights:
+        - en: "Designed and built from scratch a Kubernetes CRD and Go operator (controller-runtime, reconcile loop, finalizers) for Istio control-plane/data-plane relations; presented as the target platform design."
+          ru: "Спроектировал с нуля и реализовал CRD и Go-оператор (controller-runtime, reconcile loop, finalizers) для связей Istio control plane и data plane; решение презентовали как целевой платформенный подход."
+        - en: "Restored test suite in a customized Istio fork (80% unit-test code coverage and integration tests for ~95% of critical flows) and built a Go parallel test framework with Kubernetes and Allure."
+          ru: "Восстановил автотесты форка Istio (80% покрытия кода юнит-тестами и интеграционные тесты для ~95% критичных сценариев) и построил Go-фреймворк параллельных тестов с Kubernetes и Allure."
+        - en: "Hired 2 middle Go engineers from ~6 interviews, mentored ~10 School 21 interns, kept fork on upstream Istio and restored CI/CD."
+          ru: "Нанял 2 middle Go-разработчиков после ~6 интервью, наставлял ~10 стажёров Школы 21, обновлял форк до upstream Istio и восстанавливал CI/CD."
+      downloadHighlights:
+        - en: "Designed and built a Kubernetes CRD and Go operator from scratch (controller-runtime, reconcile loop, finalizers) for Istio control-plane/data-plane relations; presented as the target platform design."
+          ru: "Спроектировал и реализовал с нуля CRD и Go-оператор (controller-runtime, reconcile loop, finalizers) для связей Istio control plane и data plane; решение презентовали как целевой платформенный подход."
+        - en: "Restored the automated test suite in a customized Istio fork, raising unit-test code coverage to 80% and adding integration tests for ~95% of critical flows."
+          ru: "Восстановил набор автотестов в кастомизированном форке Istio, подняв покрытие кода юнит-тестами до 80% и покрыв интеграционными тестами ~95% критичных сценариев."
+        - en: "Designed and built a Go parallel integration-testing framework on Kubernetes with Allure reports in CI."
+          ru: "Спроектировал и построил Go-фреймворк параллельного интеграционного тестирования на Kubernetes с Allure-отчётами в CI."
+        - en: "Conducted ~6 technical interviews and hired 2 middle Go developers; mentored ~10 School 21 interns; updated the fork to upstream Istio and restored CI/CD."
+          ru: "Провёл ~6 технических интервью и нанял 2 middle Go-разработчиков; наставлял ~10 стажёров Школы 21; обновлял форк до upstream Istio и восстанавливал CI/CD."
+      stack:
+        - "Go"
+        - "Kubernetes"
+        - "controller-runtime"
+        - "Istio"
+        - "Service Mesh"
+        - "gRPC"
+        - "PostgreSQL"
+        - "CI/CD"
+        - "Allure"
+      url: "https://sbertech.ru"
+
+    - icon: "magnus-logo.png"
+      company: "Magnus Tech"
+      role: "Middle Go Backend Engineer"
+      startDate: "2023-01"
+      endDate: "2024-01"
+      location:
+        en: "Remote"
+        ru: "Удалённо"
+      summary:
+        en: >-
+          Magnus Tech is a custom software development company. I worked on a pricing-control platform for the Bristol retail chain that unified store data, employee actions, ML pricing recommendations, and photo confirmations into one workflow for operations teams.
+        ru: >-
+          Magnus Tech занимается заказной разработкой ПО. Я работал над платформой контроля цен для сети магазинов «Бристоль», объединявшей данные магазинов, действия сотрудников, ML-рекомендации по ценам и фотоподтверждения в единый процесс для операционных команд.
+      downloadSummary:
+        en: >-
+          Magnus Tech: pricing platform for the Bristol retail chain combining store data and ML price recommendations.
+        ru: >-
+          Magnus Tech: платформа контроля цен для сети «Бристоль» с ML-рекомендациями и данными магазинов.
+      highlights:
+        - en: "Designed Go backend services from scratch for a retail pricing platform that merged competitor and online prices, purchase and delivery costs, and per-store data into a recommended price per item."
+          ru: "Спроектировал Go backend-сервисы с нуля для платформы ценообразования в ритейле: цены конкурентов и интернет-цены, закупка, доставка и данные магазинов сводились в рекомендованную цену товара."
+        - en: "Owned data modeling and data access: PostgreSQL table partitioning, ClickHouse for analytical reads, MongoDB for message templates, stable REST contracts for web and mobile clients."
+          ru: "Отвечал за модель данных и доступ к данным: партиционирование таблиц PostgreSQL, ClickHouse под аналитические чтения, MongoDB под шаблоны сообщений, стабильные REST-контракты для веб-клиентов и мобильных приложений."
+        - en: "Covered critical pricing flows with automated tests, added Prometheus metrics and shipped the service to production; ran technical interviews for Middle candidates while covering for another team's lead."
+          ru: "Покрыл критичные сценарии ценообразования автотестами, добавил метрики Prometheus и выпустил сервис в production; проводил технические интервью на позицию Middle, подменяя тимлида смежной команды."
+      downloadHighlights:
+        - en: "Designed Go backend services from scratch for retail pricing that merged competitor and online prices, purchase and delivery costs into a recommended price per item."
+          ru: "Спроектировал Go backend-сервисы с нуля для ценообразования в ритейле: цены конкурентов и интернет-цены, закупочная цена и стоимость доставки сводились в рекомендованную цену."
+        - en: "Owned data modeling and data access: PostgreSQL table partitioning, ClickHouse for analytical reads, MongoDB for message templates and stable REST contracts for web and mobile clients."
+          ru: "Отвечал за модель данных и доступ к данным: партиционирование таблиц PostgreSQL, ClickHouse под аналитические чтения, MongoDB под шаблоны сообщений и стабильные REST-контракты для веб-клиентов и мобильных приложений."
+        - en: "Covered critical pricing flows with automated tests, added Prometheus metrics, shipped to production and ran technical interviews for Middle candidates while covering for an adjacent team's lead."
+          ru: "Покрыл критичные сценарии ценообразования автотестами, добавил метрики Prometheus, выпустил сервис в production и проводил технические интервью на позицию Middle, подменяя тимлида смежной команды."
+      stack:
+        - "Go"
+        - "PostgreSQL"
+        - "MongoDB"
+        - "ClickHouse"
+        - "Redis"
+        - "Apache Kafka"
+        - "gRPC"
+        - "REST API"
+        - "Prometheus"
+      url: "https://magnus-tech.ru"
+
+    - icon: "exnode-logo.png"
+      company: "Exnode"
+      role: "Junior Go Backend Engineer"
+      startDate: "2022-06"
+      endDate: "2023-01"
+      location:
+        en: "Moscow, Russia"
+        ru: "Москва, Россия"
+      summary:
+        en: >-
+          Crypto exchange, B2B and P2P payments: link-based payments (cards and crypto) and core exchange flows.
+        ru: >-
+          Криптобиржа, B2B- и P2P-платежи: оплата по ссылке (карты и криптовалюты) и ключевые сценарии обмена.
+      downloadSummary:
+        en: >-
+          Exnode: crypto exchange, B2B and P2P payments, currency exchange.
+        ru: >-
+          Exnode: криптобиржа, B2B- и P2P-платежи, обмен валют.
+      highlights:
+        - en: "Optimized payment and reporting queries in PostgreSQL: profiled with EXPLAIN ANALYZE and rewrote nested SELECTs to use indexes, cutting query time from 10-30 s to <1 s."
+          ru: "Оптимизировал платёжные и отчётные запросы PostgreSQL по планам EXPLAIN ANALYZE, переписав вложенные подзапросы под индексы: время сократилось с 10-30 с до <1 с."
+        - en: "Split a monolithic backend into focused services and moved internal communication from REST to gRPC, reducing latency and clarifying boundaries."
+          ru: "Разделил монолитный backend на сфокусированные сервисы и перевёл взаимодействие с REST на gRPC, снизив задержку и прояснив границы."
+        - en: "Resolved a critical currency-conversion incident: rolled back affected DB transactions and hardened validation and release discipline."
+          ru: "Устранил критический инцидент с конвертацией валют: откатил затронутые транзакции БД и усилил валидацию и дисциплину релизов."
+
+      downloadHighlights:
+        - en: "Optimized PostgreSQL payment and reporting queries via EXPLAIN ANALYZE and index-friendly rewrites, cutting query time from 10-30 s to <1 s."
+          ru: "Оптимизировал платёжные и отчётные запросы PostgreSQL по планам EXPLAIN ANALYZE, переписав вложенные подзапросы под индексы: время сократилось с 10-30 с до <1 с."
+        - en: "Split a monolithic backend into focused services and moved internal communication from REST to gRPC, reducing latency and clarifying service boundaries."
+          ru: "Разделил монолитный backend на сфокусированные сервисы и перевёл внутреннее взаимодействие с REST на gRPC, снизив задержку и прояснив границы сервисов."
+        - en: "Resolved a critical currency-conversion incident: rolled back affected DB transactions and hardened validation and release discipline."
+          ru: "Устранил критический инцидент с конвертацией валют: откатил затронутые транзакции БД и усилил валидацию и дисциплину релизов."
+      stack:
+        - "Go"
+        - "PostgreSQL"
+        - "Redis"
+        - "RabbitMQ"
+        - "gRPC"
+        - "REST API"
+        - "Vault"
+        - "AWS"
+        - "Grafana"
+      url: "https://exnode.ru"
+
+    - icon: "kaluga-logo.png"
+      company:
+        en: "Kaluga Power Supply Company"
+        ru: "Калужская сбытовая компания"
+      role: "Junior Go Backend Engineer"
+      startDate: "2021-12"
+      endDate: "2022-06"
+      location:
+        en: "Remote"
+        ru: "Удалённо"
+      summary:
+        en: >-
+          Customer portal and internal admin system for utility billing: customer accounts, payments, dashboards and 1C integrations.
+        ru: >-
+          Клиентский портал и внутренняя админ-система: лицевые счета, коммунальный биллинг, платежи, дашборды и интеграции с 1С.
+      downloadSummary:
+        en: >-
+          Customer portal and admin system: customer accounts, utility billing, payments, 1C integrations.
+        ru: >-
+          Клиентский портал и админ-система: лицевые счета, коммунальный биллинг, платежи, интеграции с 1С.
+      highlights:
+        - en: "Sole backend developer on the product: built the Go backend independently (accounts, utility billing, payments, dashboards, 1C and payment integrations) and rewrote a key PHP service in Go."
+          ru: "Единственный backend-разработчик продукта: самостоятельно построил Go backend (лицевые счета, коммунальный биллинг, платежи, дашборды, интеграции с 1С и платёжными системами) и переписал ключевой PHP-сервис на Go."
+      stack:
+        - "Go"
+        - "PHP"
+        - "PostgreSQL"
+        - {en: "1C", ru: "1С"}
+      url: "https://kskkaluga.ru"
+
+projects:
+  title:
+    en: "My Projects"
+    ru: "Мои проекты"
+  subtitle:
+    en: "Personal products and tools I design and build myself."
+    ru: "Продукты и инструменты, которые я сам придумываю и развиваю."
+  downloadTitle:
+    en: "Projects"
+    ru: "Проекты"
+  repoLabel:
+    en: "GitHub"
+    ru: "GitHub"
+  items:
+    - repo: "jorqen/LyricFlow"
+      period: "2026"
+      note:
+        en: "Private repository"
+        ru: "Приватный репозиторий"
+      media:
+        src: "lyricflow-service.png"
+        alt:
+          en: "LyricFlow operator UI: song list, slide preview and audio level meter"
+          ru: "Интерфейс пульта LyricFlow: список песен, предпросмотр слайда и индикатор звука"
+    - repo: "jorqen/harness"
+      period: "2026"
+    - name: "zerobyte_it"
+      period: "2026"
+      summary:
+        en: "Telegram tech-news bot running a live channel daily: finds stories, writes posts and picks source images."
+        ru: "Telegram-бот техно-новостей, который ежедневно ведёт живой канал: ищет инфоповоды, пишет посты и подбирает картинки из источников."
+      downloadLine:
+        en: "autonomous LLM tech-news bot running a live Telegram channel daily for 10+ months"
+        ru: "автономный LLM-бот техно-новостей, 10+ месяцев ежедневно ведущий живой Telegram-канал"
+      url: "https://t.me/zerobyte_it"
+      highlights:
+        - en: "Runs autonomously in production for 10+ months: topic search, post writing and image selection from news sources without image generation."
+          ru: "Работает автономно 10+ месяцев: поиск тем, написание постов и выбор изображений из новостных источников без генерации картинок."
+      media:
+        src: "zerobyte-channel.png"
+        alt:
+          en: "Real post of the Zerobyte Telegram channel written and published automatically by the bot"
+          ru: "Реальный пост Telegram-канала «ЗероБайт», написанный и опубликованный ботом автоматически"
+      stack:
+        - "Python"
+        - "aiogram"
+        - "Telegram Bot API"
+        - "Prompt engineering"
+    - repo: "jorqen/opa-resource-service"
+      period: "2026"
+    - repo: "jorqen/streamplanner"
+      period: "2026"
+      skipDownloads: true
+    - repo: "jorqen/telegram_bot_schedules"
+      period: "2026"
+      skipDownloads: true
+    - name: "KYT/AML Screener"
+      downloadOnly: true
+      summary:
+        en: "High-load Rust KYT/AML screening service for crypto addresses and transactions."
+        ru: "Высоконагруженный сервис KYT/AML-скрининга криптоадресов и транзакций на Rust."
+      downloadLine:
+        en: "Rust (tokio, actix-web, sqlx), SKIP LOCKED recovery, ~500 peak TPS in tests, sustained ≥20 TPS when degraded"
+        ru: "Rust (tokio, actix-web, sqlx), восстановление lease через SKIP LOCKED, ~500 TPS пика в тесте, ≥20 TPS при деградации"
+      stack:
+        - "Rust"
+        - "tokio"
+        - "actix-web"
+        - "sqlx"
+        - "k6"
+
+education:
+  title:
+    en: "Education"
+    ru: "Образование"
+  subtitle:
+    en: "Formal education and current degree track."
+    ru: "Формальное образование и текущая степень."
+  items:
+    - icon: "vstu-logo.png"
+      institution:
+        en: "Voronezh State Technical University"
+        ru: "Воронежский государственный технический университет"
+      degree:
+        en: "B.S. in Intelligent Automated Systems (part-time)"
+        ru: "Бакалавриат, интеллектуальные автоматизированные системы (заочно)"
+      startDate: "2025"
+      endDate: "2030"
+      url: "https://cchgeu.ru/"
+    - icon: "vstu-logo.png"
+      institution:
+        en: "Voronezh State Technical University"
+        ru: "Воронежский государственный технический университет"
+      degree:
+        en: "Vocational diploma in Information Technology and Programming"
+        ru: "СПО, информационные технологии и программирование"
+      startDate: "2021"
+      endDate: "2025"
+      url: "https://cchgeu.ru/"
+
+strengths:
+  title:
+    en: "How I Work"
+    ru: "Как я работаю"
+  downloadTitle:
+    en: "Summary"
+    ru: "О себе"
+  subtitle:
+    en: "What I bring to a team."
+    ru: "Что я приношу команде."
+  cards:
+    - title:
+        en: "AI-first engineering"
+        ru: "AI-first инженерия"
+      body:
+        en: "I build with AI agents daily on my own multi-agent harness: skills, hooks, gates and role-based agents. LLM pipelines help with code review and bug search; architecture and production risk stay with me."
+        ru: "Ежедневно разрабатываю через AI-агентов на собственном harness: навыки, хуки, гейты, ролевые агенты. LLM-пайплайны помогают в ревью и поиске багов; архитектура и production-риски остаются под моим контролем."
+    - title:
+        en: "Architecture through trade-offs"
+        ru: "Архитектура через компромиссы"
+      body:
+        en: "I choose designs by concrete trade-offs: latency budget, reliability, operational complexity and team capacity, from Lease+WAL HA on the broker to adaptive limits in KYT."
+        ru: "Выбираю архитектуру через конкретные компромиссы: бюджет задержки, надёжность, сложность эксплуатации и возможности команды — от Lease+WAL у брокера до адаптивных лимитов в KYT."
+    - title:
+        en: "Team leadership & hiring"
+        ru: "Лидерство и найм"
+      body:
+        en: "I run two-week sprints, 1:1s, code reviews and release planning, with hands-on experience hiring middle Go engineers and mentoring interns."
+        ru: "Веду двухнедельные спринты, 1:1, код-ревью и релизное планирование. Есть практический опыт найма middle Go-разработчиков и наставничества стажёров."
+    - title:
+        en: "Product + infrastructure"
+        ru: "Продукт + инфраструктура"
+      body:
+        en: "I build infrastructure (MQTT broker, Istio service mesh) and product backends (cards, payments, pricing, DeFi screening). I turn product goals into reliable services."
+        ru: "Строил как инфраструктуру (MQTT-брокер, Istio), так и продуктовые backend-системы (карты, платежи, ценообразование, DeFi-скрининг) — перевожу продуктовые цели в надёжные сервисы."
+    - title:
+        en: "Engineering fundamentals"
+        ru: "Инженерная база"
+      body:
+        en: "I move comfortably across stacks (Go, Rust, Istio, MQTT, Solidity) by grounding each in fundamentals of networking, concurrency and storage."
+        ru: "Уверенно работаю в разных стеках (Go, Rust, Istio, MQTT, Solidity), опираясь на базовые принципы сетей, конкурентности и хранения данных."
+    - title:
+        en: "Primary sources"
+        ru: "Первоисточники"
+      body:
+        en: "Programming since 14, commercially since 18. I rely on language specifications and primary references in my Go, Python and Rust work."
+        ru: "Программирую с 14 лет, в коммерческой разработке с 18. Опираюсь на спецификации языков и первоисточники в работе с Go, Python и Rust."
+
+skills:
+  title:
+    en: "Technical Skills"
+    ru: "Технические навыки"
+  downloadTitle:
+    en: "Skills"
+    ru: "Ключевые навыки"
+  groups:
+    # Не называть «Languages»: парсер ищет поле разговорных языков и подставит туда код.
+    - title:
+        en: "Programming Languages"
+        ru: "Языки программирования"
+      items:
+        - "Go"
+        - "Rust"
+        - "Python"
+        - "SQL"
+        - "Bash"
+        - "Java"
+        - "Kotlin"
+        - "C++"
+        - "C#"
+      downloadItems:
+        - "Go"
+        - "Rust"
+        - "Python"
+        - "SQL"
+        - "Bash"
+        - "Java"
+        - "Kotlin"
+        - "C++"
+        - "C#"
+    - title:
+        en: "APIs and Messaging"
+        ru: "API и обмен сообщениями"
+      items:
+        - "gRPC"
+        - "REST API"
+        - "MQTT"
+        - "WebSocket"
+        - "Apache Kafka"
+        - "NATS JetStream"
+        - "RabbitMQ"
+        - "Protocol Buffers"
+        - "WebRTC"
+      downloadItems:
+        - "gRPC"
+        - "REST API"
+        - "MQTT"
+        - "WebSocket"
+        - "Apache Kafka"
+        - "NATS JetStream"
+        - "RabbitMQ"
+        - "Protocol Buffers"
+        - "WebRTC"
+    - title:
+        en: "Databases and Storage"
+        ru: "Базы данных и хранилища"
+      items:
+        - "PostgreSQL"
+        - "MySQL"
+        - "Redis"
+        - "ClickHouse"
+        - "MongoDB"
+        - "MinIO"
+        - "SQLite"
+      downloadItems:
+        - "PostgreSQL"
+        - "MySQL"
+        - "Redis"
+        - "ClickHouse"
+        - "MongoDB"
+        - "MinIO"
+        - "SQLite"
+    - title:
+        en: "Platform and Delivery"
+        ru: "Платформа и поставка"
+      items:
+        - "Docker"
+        - "Kubernetes"
+        - "controller-runtime"
+        - "Helm"
+        - "Istio"
+        - "ArgoCD"
+        - "Flux CD"
+        - "Ansible"
+        - "Terraform"
+        - "AWS"
+        - "GCP"
+        - "Yandex Cloud"
+        - "Jenkins"
+        - "GitLab CI"
+        - "CI/CD"
+        - "Linux"
+      downloadItems:
+        - "Docker"
+        - "Kubernetes"
+        - "Helm"
+        - "Istio"
+        - "ArgoCD"
+        - "Terraform"
+        - "AWS"
+        - "GCP"
+        - "Yandex Cloud"
+        - "Jenkins"
+        - "GitLab CI"
+        - "Linux"
+    - title:
+        en: "Security and Identity"
+        ru: "Безопасность и доступ"
+      items:
+        - "mTLS"
+        - "TLS"
+        - "Open Policy Agent"
+        - "HashiCorp Vault"
+        - "Keycloak"
+        - "JWT"
+        - "JWKS"
+        - "RBAC"
+        - "Secrets management"
+      downloadItems:
+        - "mTLS"
+        - "Open Policy Agent"
+        - "HashiCorp Vault"
+        - "Keycloak"
+        - "JWT"
+        - "JWKS"
+        - "RBAC"
+    - title:
+        en: "AI and LLM Engineering"
+        ru: "AI и LLM-инженерия"
+      items:
+        - "OpenAI API"
+        - "Anthropic API"
+        - "Claude"
+        - "ChatGPT"
+        - "DeepSeek"
+        - "Kimi"
+        - "Claude Code"
+        - "Kimi Code"
+        - "MCP"
+        - "Multi-agent orchestration"
+        - "Function calling"
+        - "JSON Schema"
+        - "LLM-as-a-judge"
+        - "Prompt caching"
+        - "Token budgeting"
+        - "ONNX Runtime"
+        - "Whisper"
+        - "Local LLM inference"
+        - "AI-assisted development"
+      downloadItems:
+        - "OpenAI API"
+        - "Anthropic API"
+        - "Claude"
+        - "ChatGPT"
+        - "DeepSeek"
+        - "Kimi"
+        - "Claude Code"
+        - "Kimi Code"
+        - "MCP"
+        - {en: "Multi-agent orchestration", ru: "мультиагентная оркестрация"}
+        - "JSON Schema"
+        - "LLM-as-a-judge"
+        - "ONNX Runtime"
+        - {en: "Prompt caching", ru: "кеширование промптов"}
+    - title:
+        en: "Observability and Quality"
+        ru: "Наблюдаемость и качество"
+      items:
+        - "Prometheus"
+        - "Grafana"
+        - "Loki"
+        - "Tempo"
+        - "OpenTelemetry"
+        - "Sentry"
+        - "Allure"
+        - "Unit testing"
+        - "Integration testing"
+        - "E2E testing"
+        - "Testcontainers"
+        - "pprof"
+        - "Load testing"
+        - "k6"
+        - "Query optimization"
+        - "Code review"
+      downloadItems:
+        - "Prometheus"
+        - "Grafana"
+        - "OpenTelemetry"
+        - {en: "Unit testing", ru: "модульное тестирование"}
+        - {en: "Integration testing", ru: "интеграционное тестирование"}
+        - "Testcontainers"
+        - "pprof"
+        - {en: "Load testing", ru: "нагрузочное тестирование"}
+        - "k6"
+        - {en: "Query optimization", ru: "оптимизация запросов"}
+    - title:
+        en: "Core Areas"
+        ru: "Ключевые компетенции"
+      items:
+        - "Distributed systems"
+        - "High availability"
+        - {en: "Go concurrency", ru: "конкурентность в Go"}
+        - "High-load systems"
+        - "Leader election"
+        - "Kubernetes operators"
+        - "CRD"
+        - "At-least-once delivery"
+        - "Transactional outbox"
+        - "Idempotency"
+        - "Microservices"
+        - "System design"
+        - "Clean Architecture"
+        - "Hexagonal Architecture"
+        - "FinTech"
+        - "Crypto payments"
+        - "AML"
+        - "KYT"
+        - "Team leadership"
+        - "Technical interviewing"
+        - "AI-native development"
+      downloadItems:
+        - {en: "Distributed systems", ru: "распределённые системы"}
+        - {en: "High availability", ru: "высокая доступность"}
+        - {en: "Go concurrency", ru: "конкурентность в Go"}
+        - {en: "Kubernetes operators", ru: "операторы Kubernetes"}
+        - {en: "Transactional outbox", ru: "транзакционный outbox"}
+        - {en: "Idempotency", ru: "идемпотентность"}
+        - {en: "Microservices", ru: "микросервисы"}
+        - {en: "System design", ru: "проектирование систем"}
+        - "FinTech"
+        - {en: "Team leadership", ru: "техническое лидерство"}
+        - {en: "AI-native development", ru: "AI-first разработка"}
+    - title:
+        en: "Spoken Languages"
+        ru: "Разговорные языки"
+      items:
+        - en: "Russian (Native)"
+          ru: "русский (родной)"
+        - en: "English (B2)"
+          ru: "английский (B2)"
+
+preferences:
+  title:
+    en: "About me"
+    ru: "О себе"
+  groups:
+    - key: "career"
+      label:
+        en: "Goals and roles"
+        ru: "Цели и роли"
+      items:
+        - en: "Target roles: Backend Tech Lead or Engineering Manager where I own architecture and team outcomes: technical direction, delivery, mentoring and hiring."
+          ru: "Целевые роли: Backend Tech Lead или Engineering Manager, где я отвечаю за архитектуру и результат команды: направление, поставка, наставничество и найм."
+        - en: "Strongest interest in LLM platform backends: Go and Rust services, pipelines, integrations and quality tooling that keep model-based products reliable in production."
+          ru: "Главный интерес — backend-инфраструктура вокруг LLM-платформ: сервисы на Go и Rust, пайплайны, интеграции и инструменты надёжности и качества моделей в production."
+        - en: "Open source: metric fix merged in CNCF Tekton (PR #9485) and a reproducible bug report with a minimal example in ent (issue #3489)."
+          ru: "Open-source: принятое исправление метрики в CNCF Tekton (PR #9485) и воспроизводимый баг-репорт с минимальным примером в ent (issue #3489)."
+    - key: "relocation"
+      label:
+        en: "Relocation"
+        ru: "Релокация и формат"
+      items:
+        - en: "Ready to work from Turkey: I have family there, so relocation is straightforward, or I can relocate to another country for the right role."
+          ru: "Готов работать из Турции: там живут родственники, поэтому переезд простой. Также открыт к релокации в другие страны под подходящую роль."
+        - en: "Comfortable with remote, hybrid or office formats; happy to work in English-speaking international teams (daily written and spoken English)."
+          ru: "Подходят удалённый, гибридный и офисный форматы; комфортно работаю в англоязычных международных командах (ежедневное общение на английском)."
+    - key: "books"
+      label:
+        en: "Books and learning"
+        ru: "Книги и обучение"
+      items:
+        - en: "Rely on primary sources: Designing Data-Intensive Applications, Clean Code, language specifications and reference books for Python and Rust."
+          ru: "Опираюсь на первоисточники: Designing Data-Intensive Applications, Clean Code, спецификации языков и справочники по Python и Rust."
+        - en: "Track LLM and agent engineering closely: follow new model releases, agent harness patterns and tooling updates daily and apply them in my own harness."
+          ru: "Ежедневно слежу за развитием LLM и агентной инженерии: новые модели, подходы к агентным harness и инструменты сразу проверяю в своём harness."
+    - key: "life"
+      label:
+        en: "Sports and life"
+        ru: "Спорт и жизнь"
+      items:
+        - en: "Keep a steady training routine: running, gym, swimming and cycling."
+          ru: "Держу регулярный спортивный режим: бег, зал, плавание и велосипед."
+        - en: "Enjoy travelling; Japan is at the top of my list to revisit."
+          ru: "Люблю путешествовать; Япония — первое место в списке, куда хочу вернуться."

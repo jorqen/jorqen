@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "repos": {
+    "jorqen/LyricFlow": {
+      "htmlUrl": "https://github.com/jorqen/LyricFlow",
+      "private": true,
+      "card": {
+        "name": "LyricFlow",
+        "summary": {
+          "en": "Offline real-time lyric display for live events: local speech recognition finds the sung phrase and drives screens without constant operator input.",
+          "ru": "Офлайн-вывод текстов песен в реальном времени: локальное распознавание речи находит строку и ведёт экраны без постоянного участия оператора."
+        },
+        "downloadLine": {
+          "en": "local ASR on ONNX Runtime for real-time offline lyric tracking and display, OSC and WebSocket output",
+          "ru": "офлайн-вывод текстов песен в реальном времени, локальный ASR на ONNX Runtime, вывод по OSC и WebSocket"
+        },
+        "highlights": [
+          {
+            "en": "Local streaming ASR (GigaAM-v3-CTC on ONNX Runtime, ~0.1 s window inference on Apple Silicon CPU) with Smith-Waterman alignment via rapidfuzz for offline lyric tracking.",
+            "ru": "Потоковый ASR локально (GigaAM-v3-CTC на ONNX Runtime, инференс окна ~0,1 с на CPU Apple Silicon) и выравнивание Смита-Уотермана через rapidfuzz для офлайн-ведения текста."
+          },
+          {
+            "en": "Outputs to Resolume (OSC, REST and WebSocket), OBS (obs-websocket v5) and ProPresenter (HTTP); covered by unit tests and Playwright operator UI tests.",
+            "ru": "Вывод в Resolume (OSC, REST и WebSocket), OBS (obs-websocket v5) и ProPresenter (HTTP); покрыто модульными тестами и Playwright-тестами интерфейса пульта."
+          }
+        ],
+        "stack": [
+          "Python",
+          "ONNX Runtime",
+          "rapidfuzz",
+          "OSC",
+          "WebSocket",
+          "Playwright"
+        ]
+      }
+    },
+    "jorqen/harness": {
+      "htmlUrl": "https://github.com/jorqen/harness",
+      "private": false,
+      "card": {
+        "name": "Multi-Agent Harness",
+        "summary": {
+          "en": "Multi-agent development harness with scoped skills, role-based agents, lifecycle hooks and verification gates for Kimi Code and compatible clients.",
+          "ru": "Мультиагентный harness разработки: навыки по областям, ролевые агенты, хуки жизненного цикла и гейты проверки для Kimi Code и совместимых клиентов."
+        },
+        "downloadLine": {
+          "en": "multi-agent coding workflow with role-based agents, hooks, verification gates and independent LLM review",
+          "ru": "мультиагентная разработка с ролевыми агентами, хуками, гейтами проверки и независимым LLM-ревью"
+        },
+        "highlights": [
+          {
+            "en": "Independent reviewer agents run in fresh contexts without Edit/Write tools and return confirmed findings for worker agents to resolve before delivery.",
+            "ru": "Независимые reviewer-агенты работают в отдельном чистом контексте без Edit/Write-инструментов и возвращают подтверждённые находки исполнителям до сдачи."
+          },
+          {
+            "en": "Scoped skill activation per project directory and browser automation in isolated DOM sessions that close their tab without stealing human focus, keyboard or mouse.",
+            "ru": "Подключение навыков по области проекта и автоматизация браузера в изолированных DOM-сессиях с закрытием вкладки и без перехвата фокуса, клавиатуры и мыши человека."
+          }
+        ],
+        "stack": [
+          "Python",
+          "Bash",
+          "Kimi Code",
+          "MCP",
+          "Git"
+        ]
+      }
+    },
+    "jorqen/opa-resource-service": {
+      "htmlUrl": "https://github.com/jorqen/opa-resource-service",
+      "private": false,
+      "card": {
+        "name": "OPA Resource Service",
+        "summary": {
+          "en": "Go authorization service using embedded Open Policy Agent with hot-reloaded Rego policies and role checks on Keycloak-format JWT claims.",
+          "ru": "Go-сервис авторизации со встроенным Open Policy Agent, горячей перезагрузкой Rego-политик и проверкой ролей из JWT в формате Keycloak."
+        },
+        "downloadLine": {
+          "en": "Go service with embedded OPA (Rego), Keycloak-format JWT roles, atomic policy hot reload",
+          "ru": "Go-сервис со встроенным OPA (Rego), роли из JWT формата Keycloak, атомарная горячая перезагрузка"
+        },
+        "highlights": [
+          {
+            "en": "Embeds OPA v1 with rego.PrepareForEval and an atomic.Pointer query swap; fsnotify watches the policy directory and keeps the last valid policy on compile errors.",
+            "ru": "Встроенный OPA v1 через rego.PrepareForEval и атомарная подмена запроса через atomic.Pointer; fsnotify следит за каталогом и при ошибке компиляции оставляет последнюю рабочую политику."
+          },
+          {
+            "en": "Maps realm_access.roles from Keycloak-format JWT payloads (signature check delegated to the gateway) to input.roles for the data.authz.allow query, with JSON 401/403 errors; go test and opa test suites.",
+            "ru": "Передаёт realm_access.roles из payload JWT формата Keycloak (проверка подписи делегирована шлюзу) в input.roles для запроса data.authz.allow, с JSON-ошибками 401/403; тесты go test и opa test."
+          }
+        ],
+        "stack": [
+          "Go",
+          "Open Policy Agent",
+          "Rego",
+          "RBAC",
+          "JWT",
+          "fsnotify"
+        ]
+      }
+    },
+    "jorqen/streamplanner": {
+      "htmlUrl": "https://github.com/jorqen/streamplanner",
+      "private": false,
+      "card": {
+        "name": "StreamPlanner",
+        "summary": {
+          "en": "Stream card creation and scheduled go-live automation for YouTube, VK Video and RUTUBE with VK stream-key sync in OBS.",
+          "ru": "Создание карточек трансляций и автоматический выход их в эфир по расписанию на YouTube, VK Video и RUTUBE с обновлением ключа VK в OBS."
+        },
+        "downloadLine": {
+          "en": "scheduled live-card go-live on YouTube, VK Video and RUTUBE, YouTube Data API v3, OBS WebSocket",
+          "ru": "выход карточек в эфир по расписанию на YouTube, VK Video и RUTUBE, YouTube Data API v3, OBS WebSocket"
+        },
+        "highlights": [
+          {
+            "en": "Unified LivePlatform adapter protocol creates and orchestrates cards on YouTube Data API v3 (OAuth refresh, liveBroadcasts.transition), VK Video and RUTUBE from one template without duplicates.",
+            "ru": "Единый протокол адаптеров LivePlatform создаёт и ведёт карточки из одного шаблона без дублей на YouTube (Data API v3, OAuth refresh, liveBroadcasts.transition), VK Video и RUTUBE."
+          },
+          {
+            "en": "Atomically updates one-time VK keys in OBS multi-RTMP config with backup, restarting OBS only if running, off air and key changed; uses obs-websocket for status checks.",
+            "ru": "Атомарно обновляет одноразовые ключи VK в конфиге OBS multi-RTMP с бэкапом, перезапуская OBS только если он запущен, вне эфира и ключ изменился; статус проверяет через obs-websocket."
+          }
+        ],
+        "stack": [
+          "Python",
+          "OBS WebSocket",
+          "YouTube API",
+          "VK API",
+          "Tkinter",
+          "requests"
+        ]
+      }
+    },
+    "jorqen/telegram_bot_schedules": {
+      "htmlUrl": "https://github.com/jorqen/telegram_bot_schedules",
+      "private": false,
+      "card": {
+        "name": "Volunteer Schedule Bot",
+        "summary": {
+          "en": "Fork of an open-source volunteer media-team scheduler (aiogram 3, SQLite) with my scheduling changes and new tests.",
+          "ru": "Форк open-source бота расписаний волонтёрских медиа-команд (aiogram 3, SQLite) с моими доработками планирования и новыми тестами."
+        },
+        "downloadLine": {
+          "en": "volunteer schedules, min-cost max-flow assignment, replacements, Telegram and MAX sync",
+          "ru": "графики волонтёрских команд, назначение min-cost max-flow, замены, синхронизация Telegram и MAX"
+        },
+        "highlights": [
+          {
+            "en": "Implemented responsible and trainee assignment via min-cost max-flow prioritized by service history, with silence escalation and parallel curator candidate offers.",
+            "ru": "Реализовал назначение ответственных и стажёров через min-cost max-flow с приоритетом по истории участия, эскалацией молчания и параллельными предложениями куратора."
+          },
+          {
+            "en": "Split a monolithic bot.py into domain modules (assignments, scheduler, notifications) and added automated tests for the new scheduling logic.",
+            "ru": "Разделил монолитный bot.py на доменные модули (назначения, расписание, уведомления) и добавил автотесты новой логики планирования."
+          }
+        ],
+        "stack": [
+          "Python",
+          "aiogram 3",
+          "SQLite",
+          "Docker",
+          "aiohttp",
+          "GitHub Actions"
+        ]
+      }
+    }
+  }
+}

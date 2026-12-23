@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Матвей Сизов — Backend Tech Lead (Go/Rust)</title>
+  <desc id="desc">Карточка превью ссылки: Backend Tech Lead, Go и Rust, распределённые системы, высокие нагрузки и AI-разработка.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091321"/>
+      <stop offset="100%" stop-color="#0f2239"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="15%" r="75%">
+      <stop offset="0%" stop-color="#1d5fd1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1d5fd1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="72" y="76" width="6" height="478" rx="3" fill="#3b82f6"/>
+
+  <text x="112" y="142" fill="#7cadff" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="600" letter-spacing="2">jorqen.link</text>
+
+  <text x="108" y="246" fill="#ecf4ff" font-family="Helvetica, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-1">Матвей Сизов</text>
+
+  <text x="110" y="328" fill="#ecf4ff" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Backend Tech Lead (Go / Rust)</text>
+
+  <text x="110" y="404" fill="#b8c8de" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="500">Распределённые системы · High-load · HA</text>
+  <text x="110" y="454" fill="#b8c8de" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="500">AI-разработка · Мультиагентный harness</text>
+
+  <g transform="translate(110 512)" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="600">
+    <rect x="0" y="0" width="78" height="40" rx="20" fill="#1d5fd1"/>
+    <text x="39" y="27" text-anchor="middle" fill="#ffffff">Go</text>
+    <rect x="90" y="0" width="88" height="40" rx="20" fill="#132840" stroke="#355274"/>
+    <text x="134" y="27" text-anchor="middle" fill="#7cadff">Rust</text>
+    <rect x="190" y="0" width="172" height="40" rx="20" fill="#132840" stroke="#355274"/>
+    <text x="276" y="27" text-anchor="middle" fill="#7cadff">Kubernetes</text>
+  </g>
+</svg>

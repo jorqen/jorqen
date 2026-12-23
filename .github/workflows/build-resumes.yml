@@ -1,0 +1,59 @@
+name: Build And Deploy Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils fonts-dejavu-core fonts-liberation imagemagick libheif-plugin-aomenc libpango-1.0-0 libpangoft2-1.0-0 librsvg2-bin
+          python3 -m pip install --user babel jinja2 jsonschema python-docx pillow pyyaml weasyprint
+
+      - name: Run tests on runner-built outputs
+        run: python3 -m scripts.run_tests
+
+      - name: Generate resume files
+        run: |
+          ./scripts/build_resume_formats.sh
+          site_dir="${RUNNER_TEMP}/site"
+          mkdir -p "$site_dir"
+          cp -R index.html robots.txt sitemap.xml en ru assets "$site_dir/"
+          find "$site_dir" -name ".DS_Store" -delete
+          touch "$site_dir/.nojekyll"
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
