@@ -689,6 +689,15 @@ def test_sber_and_sbertech_logos_are_transparent_and_distinct() -> None:
                 if pixels[i + 3] > 200 and pixels[i] > 240 and pixels[i + 1] > 240 and pixels[i + 2] > 240
             )
             eq(f"{name}: нет непрозрачной белой подложки/окантовки", opaque_white, 0)
+            if name == "sbertech-logo.png":
+                # Фирменный цвет СберТеха — синий #007DEE, а не зелёный Сбера.
+                opaque_rgb = [
+                    (pixels[i], pixels[i + 1], pixels[i + 2])
+                    for i in range(0, len(pixels), 4)
+                    if pixels[i + 3] > 200
+                ]
+                blue_pixels = sum(1 for r, g, b in opaque_rgb if b > 200 and b > g + 60 and r < 60)
+                check("sbertech-logo.png: знак в фирменном синем цвете СберТеха", blue_pixels / len(opaque_rgb) > 0.9)
             left, top, right, bottom = rgba.getchannel("A").getbbox()
             check(
                 f"{name}: знак не упирается в край холста и центрирован с полями >=4px",
