@@ -115,7 +115,6 @@ def test_printed_text_clean_domains_and_full_click_targets() -> None:
     literal_expected = {
         "jorqen.link",
         "matvey@jorqen.link",
-        "linkedin.com/in/matveysizov",
         "github.com/jorqen",
         "t.me/jorqen",
         "atom.auto",
@@ -126,7 +125,8 @@ def test_printed_text_clean_domains_and_full_click_targets() -> None:
         "cchgeu.ru",
     }
     data = source()
-    for key in ("website", "linkedin", "github", "telegram"):
+    check("linkedin не публикуется в резюме", "linkedin" not in data["contacts"], data["contacts"])
+    for key in ("website", "email", "github", "telegram"):
         shown = gen.contact_link_text(gen.contact(data, key, "en"), shorten_web_urls=True)
         check(f"контакт {key} отображается доменом/путём из литерального эталона", shown in literal_expected, shown)
 

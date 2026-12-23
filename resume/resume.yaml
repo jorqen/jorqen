@@ -80,9 +80,6 @@ contacts:
   email:
     icon: "contact.svg"
     value: "matvey@jorqen.link"
-  linkedin:
-    icon: "linkedin.svg"
-    value: "https://linkedin.com/in/matveysizov"
   github:
     icon: "github.svg"
     value: "https://github.com/jorqen"

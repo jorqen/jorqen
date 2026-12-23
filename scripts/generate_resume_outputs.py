@@ -2409,7 +2409,7 @@ def generate_site_html(source: dict[str, Any], lang: str) -> str:
     ).replace("{name}", profile["name"])
     contact_links = "\n              ".join(
         render_contact_link(key, data["contacts"][key])
-        for key in ("email", "linkedin", "github", "telegram")
+        for key in ("email", "github", "telegram")
     )
 
     def nav_label(key: str) -> str:

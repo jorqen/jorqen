@@ -41,7 +41,6 @@ properties:
     required:
       - "website"
       - "email"
-      - "linkedin"
       - "github"
       - "telegram"
     additionalProperties: false

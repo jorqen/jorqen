@@ -324,7 +324,6 @@ def test_hero_compact_full_width_layout_and_contact_labels() -> None:
 
     expected_contacts = {
         "email": ("matvey@jorqen.link", "mailto:matvey@jorqen.link"),
-        "linkedin": ("LinkedIn", "https://linkedin.com/in/matveysizov"),
         "github": ("GitHub", "https://github.com/jorqen"),
         "telegram": ("Telegram", "https://t.me/jorqen"),
     }
@@ -350,6 +349,9 @@ def test_hero_compact_full_width_layout_and_contact_labels() -> None:
             eq(f"{lang}: href контакта {key}", a.attrs.get("href"), href)
             check(f"{lang}: title контакта {key} хранит полный адрес", href.split(":")[-1].lstrip("/") in a.attrs.get("title", "") or href == a.attrs.get("title", ""), a.attrs.get("title", ""))
             check(f"{lang}: иконка контакта {key} осталась", a.has_descendant("svg") or a.has_descendant("img"))
+
+        linkedin_links = [a for a in root.find_all("a", "action-link") if a.attrs.get("id") == "hero-linkedin"]
+        eq(f"{lang}: ссылка LinkedIn на сайте не публикуется", len(linkedin_links), 0)
 
 
 def test_hero_metrics_self_explanatory_and_no_fact_label_duplicates() -> None:
